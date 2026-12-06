@@ -1,3 +1,5 @@
+import subprocess, sys
+subprocess.check_call([sys.executable, "-m", "pip", "install", "discord.py", "flask"])
 import os
 from threading import Thread
 from flask import Flask
